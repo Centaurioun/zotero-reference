@@ -62,7 +62,7 @@
     "terser": "^5.17.2",
     "timers": "^0.1.1",
     "vue": "^3.2.47",
-    "xml2js": "^0.4.23",
+    "xml2js": "^0.6.2",
     "zotero-plugin-toolkit": "^2.2.6"
   },
   "devDependencies": {
@@ -71,7 +71,7 @@
     "compressing": "^1.7.0",
     "concurrently": "^7.6.0",
     "cross-env": "^7.0.3",
-    "esbuild": "^0.17.7",
+    "esbuild": "^0.28.1",
     "minimist": "^1.2.8",
     "release-it": "^15.6.0",
     "replace-in-file": "^6.3.5",
